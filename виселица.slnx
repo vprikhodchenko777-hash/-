@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="виселица/виселица.vcxproj" Id="fa420878-f854-429f-9c3a-1459ea15b682" />
+</Solution>
